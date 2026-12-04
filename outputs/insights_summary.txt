@@ -1,0 +1,86 @@
+STUDENT GRADE & PERFORMANCE ANALYTICS - INSIGHTS
+=======================================================
+Number of valid unique students: 102
+Overall average marks: 66.22%
+Standard deviation of averages: 9.95
+Correlation (attendance and average marks): -0.100
+Students in at-risk list: 55
+
+Subject-wise mean marks:
+                        mean   min    max
+subject                                  
+Computer Fundamentals  65.38  33.0  100.0
+English                66.25  33.0  100.0
+Mathematics            66.25  32.0  100.0
+Python                 67.01  32.0  100.0
+
+Top 10 students:
+roll_no          name  average grade
+    176        prapti    97.50     A
+     26            KK    96.75     A
+ CSE074 Reyansh Verma    86.25     A
+ CSE083  Aarav Sharma    85.50     A
+ CSE011     Meera Rao    84.25     B
+ CSE042     Meera Rao    83.25     B
+ CSE013    Kavya Khan    81.25     B
+ CSE067   Kavya Verma    80.25     B
+ CSE088  Ananya Mehta    80.00     B
+ CSE059  Vivaan Mehta    78.50     B
+
+At-risk students:
+roll_no          name  average  attendance
+ CSE001   Aditi Mehta    65.50        68.0
+ CSE002   Kabir Gupta    70.25        59.0
+ CSE005   Arjun Singh    67.75        68.0
+ CSE006   Kavya Gupta    67.00        69.0
+ CSE009   Aarav Gupta    56.75        66.0
+ CSE011     Meera Rao    84.25        66.0
+ CSE013    Kavya Khan    81.25        63.0
+ CSE014  Ananya Verma    62.25        74.0
+ CSE020    Arjun Khan    60.00        67.0
+ CSE023  Ishita Singh    49.00        62.0
+ CSE026   Rohan Gupta    69.00        68.0
+ CSE028     Sana Khan    70.00        68.0
+ CSE029    Diya Gupta    49.75        97.0
+ CSE030    Aarav Khan    62.50        72.0
+ CSE031     Sana Khan    63.50        59.0
+ CSE032  Meera Sharma    68.00        70.0
+ CSE033    Rohan Khan    70.00        67.0
+ CSE034 Ishita Sharma    62.75        67.0
+ CSE035  Vivaan Mehta    75.25        55.0
+ CSE036 Ishita Sharma    78.00        62.0
+ CSE037      Diya Rao    59.00        63.0
+ CSE038  Aarav Sharma    63.00        74.0
+ CSE040   Meera Gupta    55.75        70.0
+ CSE041  Ishita Mehta    74.00        65.0
+ CSE042     Meera Rao    83.25        56.0
+ CSE043   Meera Mehta    56.50        71.0
+ CSE045    Arjun Khan    68.25        74.0
+ CSE046     Arjun Rao    52.50        57.0
+ CSE049   Aditi Mehta    73.00        73.0
+ CSE050   Aditi Gupta    70.50        74.0
+ CSE051   Aarav Mehta    70.50        61.0
+ CSE053     Rohan Rao    72.00        63.0
+ CSE058   Ishaan Khan    48.75        65.0
+ CSE060   Aarav Mehta    52.75        67.0
+ CSE061   Arjun Singh    70.50        66.0
+ CSE062    Diya Gupta    62.75        58.0
+ CSE063   Ishita Khan    58.75        55.0
+ CSE064   Meera Verma    48.00        95.0
+ CSE066   Rohan Mehta    75.75        74.0
+ CSE068    Sana Gupta    52.00        66.0
+ CSE069  Vivaan Verma    76.75        63.0
+ CSE070  Kavya Sharma    63.50        74.0
+ CSE073    Diya Singh    48.75       100.0
+ CSE074 Reyansh Verma    86.25        69.0
+ CSE077  Arjun Sharma    69.25        59.0
+ CSE079   Kavya Verma    69.25        66.0
+ CSE080    Sana Singh    76.00        72.0
+ CSE083  Aarav Sharma    85.50        74.0
+ CSE084   Kavya Verma    68.00        59.0
+ CSE086   Sana Sharma    48.00        73.0
+ CSE088  Ananya Mehta    80.00        61.0
+ CSE089    Diya Verma    67.25        64.0
+ CSE092   Ishaan Khan    58.75        65.0
+ CSE094    Aarav Khan    63.25        65.0
+ CSE098    Aditi Khan    73.25        71.0

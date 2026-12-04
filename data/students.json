@@ -1,0 +1,1517 @@
+[
+    {
+        "roll_no": "CSE001",
+        "name": "Aditi Mehta",
+        "student_type": "UG",
+        "attendance": 68.0,
+        "subject_marks": {
+            "Python": 56.0,
+            "Mathematics": 77.0,
+            "Computer Fundamentals": 91.0,
+            "English": 38.0
+        },
+        "total": 262.0,
+        "average": 65.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE002",
+        "name": "Kabir Gupta",
+        "student_type": "UG",
+        "attendance": 59.0,
+        "subject_marks": {
+            "Python": 60.0,
+            "Mathematics": 68.0,
+            "Computer Fundamentals": 94.0,
+            "English": 59.0
+        },
+        "total": 281.0,
+        "average": 70.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE003",
+        "name": "Arjun Rao",
+        "student_type": "UG",
+        "attendance": 89.0,
+        "subject_marks": {
+            "Python": 64.0,
+            "Mathematics": 56.0,
+            "Computer Fundamentals": 52.0,
+            "English": 43.0
+        },
+        "total": 215.0,
+        "average": 53.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE004",
+        "name": "Rohan Khan",
+        "student_type": "PG",
+        "attendance": 80.0,
+        "subject_marks": {
+            "Python": 78.0,
+            "Mathematics": 56.0,
+            "Computer Fundamentals": 92.0,
+            "English": 73.0
+        },
+        "total": 299.0,
+        "average": 74.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE005",
+        "name": "Arjun Singh",
+        "student_type": "UG",
+        "attendance": 68.0,
+        "subject_marks": {
+            "Python": 86.0,
+            "Mathematics": 58.0,
+            "Computer Fundamentals": 40.0,
+            "English": 87.0
+        },
+        "total": 271.0,
+        "average": 67.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE006",
+        "name": "Kavya Gupta",
+        "student_type": "UG",
+        "attendance": 69.0,
+        "subject_marks": {
+            "Python": 46.0,
+            "Mathematics": 74.0,
+            "Computer Fundamentals": 66.0,
+            "English": 82.0
+        },
+        "total": 268.0,
+        "average": 67.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE007",
+        "name": "Aarav Rao",
+        "student_type": "UG",
+        "attendance": 84.0,
+        "subject_marks": {
+            "Python": 86.0,
+            "Mathematics": 41.0,
+            "Computer Fundamentals": 83.0,
+            "English": 85.0
+        },
+        "total": 295.0,
+        "average": 73.75,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE008",
+        "name": "Kavya Sharma",
+        "student_type": "PG",
+        "attendance": 78.0,
+        "subject_marks": {
+            "Python": 59.0,
+            "Mathematics": 100.0,
+            "Computer Fundamentals": 44.0,
+            "English": 76.0
+        },
+        "total": 279.0,
+        "average": 69.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE009",
+        "name": "Aarav Gupta",
+        "student_type": "UG",
+        "attendance": 66.0,
+        "subject_marks": {
+            "Python": 78.0,
+            "Mathematics": 33.0,
+            "Computer Fundamentals": 65.0,
+            "English": 51.0
+        },
+        "total": 227.0,
+        "average": 56.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE010",
+        "name": "Aditi Khan",
+        "student_type": "UG",
+        "attendance": 78.0,
+        "subject_marks": {
+            "Python": 67.0,
+            "Mathematics": 40.0,
+            "Computer Fundamentals": 51.0,
+            "English": 83.0
+        },
+        "total": 241.0,
+        "average": 60.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE011",
+        "name": "Meera Rao",
+        "student_type": "UG",
+        "attendance": 66.0,
+        "subject_marks": {
+            "Python": 92.0,
+            "Mathematics": 53.0,
+            "Computer Fundamentals": 95.0,
+            "English": 97.0
+        },
+        "total": 337.0,
+        "average": 84.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE012",
+        "name": "Aarav Mehta",
+        "student_type": "PG",
+        "attendance": 77.0,
+        "subject_marks": {
+            "Python": 99.0,
+            "Mathematics": 32.0,
+            "Computer Fundamentals": 42.0,
+            "English": 40.0
+        },
+        "total": 213.0,
+        "average": 53.25,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE013",
+        "name": "Kavya Khan",
+        "student_type": "UG",
+        "attendance": 63.0,
+        "subject_marks": {
+            "Python": 100.0,
+            "Mathematics": 88.0,
+            "Computer Fundamentals": 47.0,
+            "English": 90.0
+        },
+        "total": 325.0,
+        "average": 81.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE014",
+        "name": "Ananya Verma",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 54.0,
+            "Mathematics": 57.0,
+            "Computer Fundamentals": 89.0,
+            "English": 49.0
+        },
+        "total": 249.0,
+        "average": 62.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE015",
+        "name": "Sana Mehta",
+        "student_type": "UG",
+        "attendance": 99.0,
+        "subject_marks": {
+            "Python": 75.0,
+            "Mathematics": 80.0,
+            "Computer Fundamentals": 40.0,
+            "English": 39.0
+        },
+        "total": 234.0,
+        "average": 58.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE016",
+        "name": "Meera Khan",
+        "student_type": "PG",
+        "attendance": 75.0,
+        "subject_marks": {
+            "Python": 76.0,
+            "Mathematics": 91.0,
+            "Computer Fundamentals": 39.0,
+            "English": 56.0
+        },
+        "total": 262.0,
+        "average": 65.5,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE017",
+        "name": "Arjun Verma",
+        "student_type": "UG",
+        "attendance": 82.0,
+        "subject_marks": {
+            "Python": 43.0,
+            "Mathematics": 67.0,
+            "Computer Fundamentals": 51.0,
+            "English": 64.0
+        },
+        "total": 225.0,
+        "average": 56.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE018",
+        "name": "Ananya Singh",
+        "student_type": "UG",
+        "attendance": 96.0,
+        "subject_marks": {
+            "Python": 46.0,
+            "Mathematics": 99.0,
+            "Computer Fundamentals": 72.0,
+            "English": 63.0
+        },
+        "total": 280.0,
+        "average": 70.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE019",
+        "name": "Ishaan Mehta",
+        "student_type": "UG",
+        "attendance": 84.0,
+        "subject_marks": {
+            "Python": 54.0,
+            "Mathematics": 33.0,
+            "Computer Fundamentals": 33.0,
+            "English": 82.0
+        },
+        "total": 202.0,
+        "average": 50.5,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE020",
+        "name": "Arjun Khan",
+        "student_type": "PG",
+        "attendance": 67.0,
+        "subject_marks": {
+            "Python": 37.0,
+            "Mathematics": 75.0,
+            "Computer Fundamentals": 62.0,
+            "English": 66.0
+        },
+        "total": 240.0,
+        "average": 60.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE021",
+        "name": "Ishita Singh",
+        "student_type": "UG",
+        "attendance": 77.0,
+        "subject_marks": {
+            "Python": 100.0,
+            "Mathematics": 72.0,
+            "Computer Fundamentals": 74.0,
+            "English": 34.0
+        },
+        "total": 280.0,
+        "average": 70.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE022",
+        "name": "Reyansh Verma",
+        "student_type": "UG",
+        "attendance": 88.0,
+        "subject_marks": {
+            "Python": 78.0,
+            "Mathematics": 83.0,
+            "Computer Fundamentals": 83.0,
+            "English": 38.0
+        },
+        "total": 282.0,
+        "average": 70.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE023",
+        "name": "Ishita Singh",
+        "student_type": "UG",
+        "attendance": 62.0,
+        "subject_marks": {
+            "Python": 40.0,
+            "Mathematics": 59.0,
+            "Computer Fundamentals": 50.0,
+            "English": 47.0
+        },
+        "total": 196.0,
+        "average": 49.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE024",
+        "name": "Aditi Khan",
+        "student_type": "PG",
+        "attendance": 98.0,
+        "subject_marks": {
+            "Python": 79.0,
+            "Mathematics": 35.0,
+            "Computer Fundamentals": 89.0,
+            "English": 57.0
+        },
+        "total": 260.0,
+        "average": 65.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE025",
+        "name": "Arjun Mehta",
+        "student_type": "UG",
+        "attendance": 90.0,
+        "subject_marks": {
+            "Python": 78.0,
+            "Mathematics": 97.0,
+            "Computer Fundamentals": 58.0,
+            "English": 48.0
+        },
+        "total": 281.0,
+        "average": 70.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE026",
+        "name": "Rohan Gupta",
+        "student_type": "UG",
+        "attendance": 68.0,
+        "subject_marks": {
+            "Python": 72.0,
+            "Mathematics": 70.0,
+            "Computer Fundamentals": 70.0,
+            "English": 64.0
+        },
+        "total": 276.0,
+        "average": 69.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE027",
+        "name": "Aarav Mehta",
+        "student_type": "UG",
+        "attendance": 76.0,
+        "subject_marks": {
+            "Python": 90.0,
+            "Mathematics": 70.0,
+            "Computer Fundamentals": 37.0,
+            "English": 63.0
+        },
+        "total": 260.0,
+        "average": 65.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE028",
+        "name": "Sana Khan",
+        "student_type": "PG",
+        "attendance": 68.0,
+        "subject_marks": {
+            "Python": 88.0,
+            "Mathematics": 88.0,
+            "Computer Fundamentals": 38.0,
+            "English": 66.0
+        },
+        "total": 280.0,
+        "average": 70.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE029",
+        "name": "Diya Gupta",
+        "student_type": "UG",
+        "attendance": 97.0,
+        "subject_marks": {
+            "Python": 36.0,
+            "Mathematics": 91.0,
+            "Computer Fundamentals": 39.0,
+            "English": 33.0
+        },
+        "total": 199.0,
+        "average": 49.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE030",
+        "name": "Aarav Khan",
+        "student_type": "UG",
+        "attendance": 72.0,
+        "subject_marks": {
+            "Python": 67.0,
+            "Mathematics": 50.0,
+            "Computer Fundamentals": 94.0,
+            "English": 39.0
+        },
+        "total": 250.0,
+        "average": 62.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE031",
+        "name": "Sana Khan",
+        "student_type": "UG",
+        "attendance": 59.0,
+        "subject_marks": {
+            "Python": 47.0,
+            "Mathematics": 43.0,
+            "Computer Fundamentals": 89.0,
+            "English": 75.0
+        },
+        "total": 254.0,
+        "average": 63.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE032",
+        "name": "Meera Sharma",
+        "student_type": "PG",
+        "attendance": 70.0,
+        "subject_marks": {
+            "Python": 50.0,
+            "Mathematics": 92.0,
+            "Computer Fundamentals": 85.0,
+            "English": 45.0
+        },
+        "total": 272.0,
+        "average": 68.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE033",
+        "name": "Rohan Khan",
+        "student_type": "UG",
+        "attendance": 67.0,
+        "subject_marks": {
+            "Python": 77.0,
+            "Mathematics": 59.0,
+            "Computer Fundamentals": 100.0,
+            "English": 44.0
+        },
+        "total": 280.0,
+        "average": 70.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE034",
+        "name": "Ishita Sharma",
+        "student_type": "UG",
+        "attendance": 67.0,
+        "subject_marks": {
+            "Python": 52.0,
+            "Mathematics": 54.0,
+            "Computer Fundamentals": 56.0,
+            "English": 89.0
+        },
+        "total": 251.0,
+        "average": 62.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE035",
+        "name": "Vivaan Mehta",
+        "student_type": "UG",
+        "attendance": 55.0,
+        "subject_marks": {
+            "Python": 98.0,
+            "Mathematics": 97.0,
+            "Computer Fundamentals": 61.0,
+            "English": 45.0
+        },
+        "total": 301.0,
+        "average": 75.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE036",
+        "name": "Ishita Sharma",
+        "student_type": "PG",
+        "attendance": 62.0,
+        "subject_marks": {
+            "Python": 74.0,
+            "Mathematics": 97.0,
+            "Computer Fundamentals": 48.0,
+            "English": 93.0
+        },
+        "total": 312.0,
+        "average": 78.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE037",
+        "name": "Diya Rao",
+        "student_type": "UG",
+        "attendance": 63.0,
+        "subject_marks": {
+            "Python": 37.0,
+            "Mathematics": 89.0,
+            "Computer Fundamentals": 43.0,
+            "English": 67.0
+        },
+        "total": 236.0,
+        "average": 59.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE038",
+        "name": "Aarav Sharma",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 39.0,
+            "Mathematics": 46.0,
+            "Computer Fundamentals": 68.0,
+            "English": 99.0
+        },
+        "total": 252.0,
+        "average": 63.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE039",
+        "name": "Aditi Mehta",
+        "student_type": "UG",
+        "attendance": 79.0,
+        "subject_marks": {
+            "Python": 68.0,
+            "Mathematics": 62.0,
+            "Computer Fundamentals": 53.0,
+            "English": 81.0
+        },
+        "total": 264.0,
+        "average": 66.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE040",
+        "name": "Meera Gupta",
+        "student_type": "PG",
+        "attendance": 70.0,
+        "subject_marks": {
+            "Python": 51.0,
+            "Mathematics": 74.0,
+            "Computer Fundamentals": 36.0,
+            "English": 62.0
+        },
+        "total": 223.0,
+        "average": 55.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE041",
+        "name": "Ishita Mehta",
+        "student_type": "UG",
+        "attendance": 65.0,
+        "subject_marks": {
+            "Python": 92.0,
+            "Mathematics": 63.0,
+            "Computer Fundamentals": 57.0,
+            "English": 84.0
+        },
+        "total": 296.0,
+        "average": 74.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE042",
+        "name": "Meera Rao",
+        "student_type": "UG",
+        "attendance": 56.0,
+        "subject_marks": {
+            "Python": 95.0,
+            "Mathematics": 88.0,
+            "Computer Fundamentals": 94.0,
+            "English": 56.0
+        },
+        "total": 333.0,
+        "average": 83.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE043",
+        "name": "Meera Mehta",
+        "student_type": "UG",
+        "attendance": 71.0,
+        "subject_marks": {
+            "Python": 56.0,
+            "Mathematics": 74.0,
+            "Computer Fundamentals": 36.0,
+            "English": 60.0
+        },
+        "total": 226.0,
+        "average": 56.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE044",
+        "name": "Vivaan Rao",
+        "student_type": "PG",
+        "attendance": 97.0,
+        "subject_marks": {
+            "Python": 36.0,
+            "Mathematics": 80.0,
+            "Computer Fundamentals": 48.0,
+            "English": 64.0
+        },
+        "total": 228.0,
+        "average": 57.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE045",
+        "name": "Arjun Khan",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 79.0,
+            "Mathematics": 90.0,
+            "Computer Fundamentals": 65.0,
+            "English": 39.0
+        },
+        "total": 273.0,
+        "average": 68.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE046",
+        "name": "Arjun Rao",
+        "student_type": "UG",
+        "attendance": 57.0,
+        "subject_marks": {
+            "Python": 43.0,
+            "Mathematics": 54.0,
+            "Computer Fundamentals": 34.0,
+            "English": 79.0
+        },
+        "total": 210.0,
+        "average": 52.5,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE047",
+        "name": "Rohan Sharma",
+        "student_type": "UG",
+        "attendance": 79.0,
+        "subject_marks": {
+            "Python": 81.0,
+            "Mathematics": 37.0,
+            "Computer Fundamentals": 77.0,
+            "English": 39.0
+        },
+        "total": 234.0,
+        "average": 58.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE048",
+        "name": "Reyansh Verma",
+        "student_type": "PG",
+        "attendance": 81.0,
+        "subject_marks": {
+            "Python": 48.0,
+            "Mathematics": 94.0,
+            "Computer Fundamentals": 82.0,
+            "English": 45.0
+        },
+        "total": 269.0,
+        "average": 67.25,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE049",
+        "name": "Aditi Mehta",
+        "student_type": "UG",
+        "attendance": 73.0,
+        "subject_marks": {
+            "Python": 88.0,
+            "Mathematics": 66.0,
+            "Computer Fundamentals": 79.0,
+            "English": 59.0
+        },
+        "total": 292.0,
+        "average": 73.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE050",
+        "name": "Aditi Gupta",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 82.0,
+            "Mathematics": 49.0,
+            "Computer Fundamentals": 53.0,
+            "English": 98.0
+        },
+        "total": 282.0,
+        "average": 70.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE051",
+        "name": "Aarav Mehta",
+        "student_type": "UG",
+        "attendance": 61.0,
+        "subject_marks": {
+            "Python": 61.0,
+            "Mathematics": 85.0,
+            "Computer Fundamentals": 99.0,
+            "English": 37.0
+        },
+        "total": 282.0,
+        "average": 70.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE052",
+        "name": "Aditi Singh",
+        "student_type": "PG",
+        "attendance": 94.0,
+        "subject_marks": {
+            "Python": 33.0,
+            "Mathematics": 94.0,
+            "Computer Fundamentals": 68.0,
+            "English": 90.0
+        },
+        "total": 285.0,
+        "average": 71.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE053",
+        "name": "Rohan Rao",
+        "student_type": "UG",
+        "attendance": 63.0,
+        "subject_marks": {
+            "Python": 68.0,
+            "Mathematics": 49.0,
+            "Computer Fundamentals": 78.0,
+            "English": 93.0
+        },
+        "total": 288.0,
+        "average": 72.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE054",
+        "name": "Vivaan Rao",
+        "student_type": "UG",
+        "attendance": 85.0,
+        "subject_marks": {
+            "Python": 88.0,
+            "Mathematics": 40.0,
+            "Computer Fundamentals": 81.0,
+            "English": 44.0
+        },
+        "total": 253.0,
+        "average": 63.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE055",
+        "name": "Ishaan Singh",
+        "student_type": "UG",
+        "attendance": 79.0,
+        "subject_marks": {
+            "Python": 44.0,
+            "Mathematics": 39.0,
+            "Computer Fundamentals": 90.0,
+            "English": 66.0
+        },
+        "total": 239.0,
+        "average": 59.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE056",
+        "name": "Sana Rao",
+        "student_type": "PG",
+        "attendance": 81.0,
+        "subject_marks": {
+            "Python": 53.0,
+            "Mathematics": 41.0,
+            "Computer Fundamentals": 61.0,
+            "English": 100.0
+        },
+        "total": 255.0,
+        "average": 63.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE057",
+        "name": "Reyansh Rao",
+        "student_type": "UG",
+        "attendance": 92.0,
+        "subject_marks": {
+            "Python": 85.0,
+            "Mathematics": 54.0,
+            "Computer Fundamentals": 38.0,
+            "English": 79.0
+        },
+        "total": 256.0,
+        "average": 64.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE058",
+        "name": "Ishaan Khan",
+        "student_type": "UG",
+        "attendance": 65.0,
+        "subject_marks": {
+            "Python": 45.0,
+            "Mathematics": 33.0,
+            "Computer Fundamentals": 53.0,
+            "English": 64.0
+        },
+        "total": 195.0,
+        "average": 48.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE059",
+        "name": "Vivaan Mehta",
+        "student_type": "UG",
+        "attendance": 98.0,
+        "subject_marks": {
+            "Python": 99.0,
+            "Mathematics": 48.0,
+            "Computer Fundamentals": 68.0,
+            "English": 99.0
+        },
+        "total": 314.0,
+        "average": 78.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE060",
+        "name": "Aarav Mehta",
+        "student_type": "PG",
+        "attendance": 67.0,
+        "subject_marks": {
+            "Python": 63.0,
+            "Mathematics": 43.0,
+            "Computer Fundamentals": 56.0,
+            "English": 49.0
+        },
+        "total": 211.0,
+        "average": 52.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE061",
+        "name": "Arjun Singh",
+        "student_type": "UG",
+        "attendance": 66.0,
+        "subject_marks": {
+            "Python": 92.0,
+            "Mathematics": 47.0,
+            "Computer Fundamentals": 50.0,
+            "English": 93.0
+        },
+        "total": 282.0,
+        "average": 70.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE062",
+        "name": "Diya Gupta",
+        "student_type": "UG",
+        "attendance": 58.0,
+        "subject_marks": {
+            "Python": 49.0,
+            "Mathematics": 55.0,
+            "Computer Fundamentals": 52.0,
+            "English": 95.0
+        },
+        "total": 251.0,
+        "average": 62.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE063",
+        "name": "Ishita Khan",
+        "student_type": "UG",
+        "attendance": 55.0,
+        "subject_marks": {
+            "Python": 53.0,
+            "Mathematics": 77.0,
+            "Computer Fundamentals": 41.0,
+            "English": 64.0
+        },
+        "total": 235.0,
+        "average": 58.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE064",
+        "name": "Meera Verma",
+        "student_type": "PG",
+        "attendance": 95.0,
+        "subject_marks": {
+            "Python": 32.0,
+            "Mathematics": 73.0,
+            "Computer Fundamentals": 36.0,
+            "English": 51.0
+        },
+        "total": 192.0,
+        "average": 48.0,
+        "grade": "F"
+    },
+    {
+        "roll_no": "CSE065",
+        "name": "Kabir Verma",
+        "student_type": "UG",
+        "attendance": 92.0,
+        "subject_marks": {
+            "Python": 52.0,
+            "Mathematics": 84.0,
+            "Computer Fundamentals": 63.0,
+            "English": 57.0
+        },
+        "total": 256.0,
+        "average": 64.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE066",
+        "name": "Rohan Mehta",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 74.0,
+            "Mathematics": 76.0,
+            "Computer Fundamentals": 81.0,
+            "English": 72.0
+        },
+        "total": 303.0,
+        "average": 75.75,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE067",
+        "name": "Kavya Verma",
+        "student_type": "UG",
+        "attendance": 97.0,
+        "subject_marks": {
+            "Python": 69.0,
+            "Mathematics": 68.0,
+            "Computer Fundamentals": 98.0,
+            "English": 86.0
+        },
+        "total": 321.0,
+        "average": 80.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE068",
+        "name": "Sana Gupta",
+        "student_type": "PG",
+        "attendance": 66.0,
+        "subject_marks": {
+            "Python": 50.0,
+            "Mathematics": 33.0,
+            "Computer Fundamentals": 80.0,
+            "English": 45.0
+        },
+        "total": 208.0,
+        "average": 52.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE069",
+        "name": "Vivaan Verma",
+        "student_type": "UG",
+        "attendance": 63.0,
+        "subject_marks": {
+            "Python": 64.0,
+            "Mathematics": 59.0,
+            "Computer Fundamentals": 89.0,
+            "English": 95.0
+        },
+        "total": 307.0,
+        "average": 76.75,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE070",
+        "name": "Kavya Sharma",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 45.0,
+            "Mathematics": 42.0,
+            "Computer Fundamentals": 85.0,
+            "English": 82.0
+        },
+        "total": 254.0,
+        "average": 63.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE071",
+        "name": "Aarav Khan",
+        "student_type": "UG",
+        "attendance": 94.0,
+        "subject_marks": {
+            "Python": 54.0,
+            "Mathematics": 48.0,
+            "Computer Fundamentals": 96.0,
+            "English": 83.0
+        },
+        "total": 281.0,
+        "average": 70.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE072",
+        "name": "Kavya Mehta",
+        "student_type": "PG",
+        "attendance": 98.0,
+        "subject_marks": {
+            "Python": 77.0,
+            "Mathematics": 42.0,
+            "Computer Fundamentals": 54.0,
+            "English": 58.0
+        },
+        "total": 231.0,
+        "average": 57.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE073",
+        "name": "Diya Singh",
+        "student_type": "UG",
+        "attendance": 100.0,
+        "subject_marks": {
+            "Python": 71.0,
+            "Mathematics": 32.0,
+            "Computer Fundamentals": 54.0,
+            "English": 38.0
+        },
+        "total": 195.0,
+        "average": 48.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE074",
+        "name": "Reyansh Verma",
+        "student_type": "UG",
+        "attendance": 69.0,
+        "subject_marks": {
+            "Python": 96.0,
+            "Mathematics": 57.0,
+            "Computer Fundamentals": 99.0,
+            "English": 93.0
+        },
+        "total": 345.0,
+        "average": 86.25,
+        "grade": "A"
+    },
+    {
+        "roll_no": "CSE075",
+        "name": "Arjun Rao",
+        "student_type": "UG",
+        "attendance": 95.0,
+        "subject_marks": {
+            "Python": 78.0,
+            "Mathematics": 54.0,
+            "Computer Fundamentals": 33.0,
+            "English": 95.0
+        },
+        "total": 260.0,
+        "average": 65.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE076",
+        "name": "Ananya Gupta",
+        "student_type": "PG",
+        "attendance": 97.0,
+        "subject_marks": {
+            "Python": 62.0,
+            "Mathematics": 71.0,
+            "Computer Fundamentals": 88.0,
+            "English": 73.0
+        },
+        "total": 294.0,
+        "average": 73.5,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE077",
+        "name": "Arjun Sharma",
+        "student_type": "UG",
+        "attendance": 59.0,
+        "subject_marks": {
+            "Python": 88.0,
+            "Mathematics": 77.0,
+            "Computer Fundamentals": 36.0,
+            "English": 76.0
+        },
+        "total": 277.0,
+        "average": 69.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE078",
+        "name": "Aarav Sharma",
+        "student_type": "UG",
+        "attendance": 84.0,
+        "subject_marks": {
+            "Python": 78.0,
+            "Mathematics": 76.0,
+            "Computer Fundamentals": 73.0,
+            "English": 40.0
+        },
+        "total": 267.0,
+        "average": 66.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE079",
+        "name": "Kavya Verma",
+        "student_type": "UG",
+        "attendance": 66.0,
+        "subject_marks": {
+            "Python": 80.0,
+            "Mathematics": 70.0,
+            "Computer Fundamentals": 60.0,
+            "English": 67.0
+        },
+        "total": 277.0,
+        "average": 69.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE080",
+        "name": "Sana Singh",
+        "student_type": "PG",
+        "attendance": 72.0,
+        "subject_marks": {
+            "Python": 100.0,
+            "Mathematics": 57.0,
+            "Computer Fundamentals": 49.0,
+            "English": 98.0
+        },
+        "total": 304.0,
+        "average": 76.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE081",
+        "name": "Ishita Mehta",
+        "student_type": "UG",
+        "attendance": 81.0,
+        "subject_marks": {
+            "Python": 45.0,
+            "Mathematics": 50.0,
+            "Computer Fundamentals": 77.0,
+            "English": 35.0
+        },
+        "total": 207.0,
+        "average": 51.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE082",
+        "name": "Reyansh Verma",
+        "student_type": "UG",
+        "attendance": 81.0,
+        "subject_marks": {
+            "Python": 72.0,
+            "Mathematics": 68.0,
+            "Computer Fundamentals": 79.0,
+            "English": 75.0
+        },
+        "total": 294.0,
+        "average": 73.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE083",
+        "name": "Aarav Sharma",
+        "student_type": "UG",
+        "attendance": 74.0,
+        "subject_marks": {
+            "Python": 97.0,
+            "Mathematics": 98.0,
+            "Computer Fundamentals": 60.0,
+            "English": 87.0
+        },
+        "total": 342.0,
+        "average": 85.5,
+        "grade": "A"
+    },
+    {
+        "roll_no": "CSE084",
+        "name": "Kavya Verma",
+        "student_type": "PG",
+        "attendance": 59.0,
+        "subject_marks": {
+            "Python": 79.0,
+            "Mathematics": 57.0,
+            "Computer Fundamentals": 62.0,
+            "English": 74.0
+        },
+        "total": 272.0,
+        "average": 68.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE085",
+        "name": "Meera Verma",
+        "student_type": "UG",
+        "attendance": 77.0,
+        "subject_marks": {
+            "Python": 71.0,
+            "Mathematics": 42.0,
+            "Computer Fundamentals": 71.0,
+            "English": 100.0
+        },
+        "total": 284.0,
+        "average": 71.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE086",
+        "name": "Sana Sharma",
+        "student_type": "UG",
+        "attendance": 73.0,
+        "subject_marks": {
+            "Python": 34.0,
+            "Mathematics": 60.0,
+            "Computer Fundamentals": 62.0,
+            "English": 36.0
+        },
+        "total": 192.0,
+        "average": 48.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE087",
+        "name": "Kavya Sharma",
+        "student_type": "UG",
+        "attendance": 80.0,
+        "subject_marks": {
+            "Python": 83.0,
+            "Mathematics": 42.0,
+            "Computer Fundamentals": 90.0,
+            "English": 75.0
+        },
+        "total": 290.0,
+        "average": 72.5,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE088",
+        "name": "Ananya Mehta",
+        "student_type": "PG",
+        "attendance": 61.0,
+        "subject_marks": {
+            "Python": 80.0,
+            "Mathematics": 81.0,
+            "Computer Fundamentals": 74.0,
+            "English": 85.0
+        },
+        "total": 320.0,
+        "average": 80.0,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE089",
+        "name": "Diya Verma",
+        "student_type": "UG",
+        "attendance": 64.0,
+        "subject_marks": {
+            "Python": 65.0,
+            "Mathematics": 71.0,
+            "Computer Fundamentals": 92.0,
+            "English": 41.0
+        },
+        "total": 269.0,
+        "average": 67.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE090",
+        "name": "Ananya Sharma",
+        "student_type": "UG",
+        "attendance": 88.0,
+        "subject_marks": {
+            "Python": 34.0,
+            "Mathematics": 60.0,
+            "Computer Fundamentals": 94.0,
+            "English": 52.0
+        },
+        "total": 240.0,
+        "average": 60.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE091",
+        "name": "Reyansh Gupta",
+        "student_type": "UG",
+        "attendance": 84.0,
+        "subject_marks": {
+            "Python": 52.0,
+            "Mathematics": 99.0,
+            "Computer Fundamentals": 68.0,
+            "English": 56.0
+        },
+        "total": 275.0,
+        "average": 68.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE092",
+        "name": "Ishaan Khan",
+        "student_type": "PG",
+        "attendance": 65.0,
+        "subject_marks": {
+            "Python": 41.0,
+            "Mathematics": 52.0,
+            "Computer Fundamentals": 68.0,
+            "English": 74.0
+        },
+        "total": 235.0,
+        "average": 58.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE093",
+        "name": "Ishaan Khan",
+        "student_type": "UG",
+        "attendance": 100.0,
+        "subject_marks": {
+            "Python": 43.0,
+            "Mathematics": 57.0,
+            "Computer Fundamentals": 67.0,
+            "English": 37.0
+        },
+        "total": 204.0,
+        "average": 51.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE094",
+        "name": "Aarav Khan",
+        "student_type": "UG",
+        "attendance": 65.0,
+        "subject_marks": {
+            "Python": 55.0,
+            "Mathematics": 76.0,
+            "Computer Fundamentals": 39.0,
+            "English": 83.0
+        },
+        "total": 253.0,
+        "average": 63.25,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE095",
+        "name": "Ishita Verma",
+        "student_type": "UG",
+        "attendance": 85.0,
+        "subject_marks": {
+            "Python": 85.0,
+            "Mathematics": 99.0,
+            "Computer Fundamentals": 37.0,
+            "English": 58.0
+        },
+        "total": 279.0,
+        "average": 69.75,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE096",
+        "name": "Ishita Gupta",
+        "student_type": "PG",
+        "attendance": 88.0,
+        "subject_marks": {
+            "Python": 42.0,
+            "Mathematics": 81.0,
+            "Computer Fundamentals": 51.0,
+            "English": 86.0
+        },
+        "total": 260.0,
+        "average": 65.0,
+        "grade": "D"
+    },
+    {
+        "roll_no": "CSE097",
+        "name": "Sana Sharma",
+        "student_type": "UG",
+        "attendance": 81.0,
+        "subject_marks": {
+            "Python": 74.0,
+            "Mathematics": 96.0,
+            "Computer Fundamentals": 42.0,
+            "English": 44.0
+        },
+        "total": 256.0,
+        "average": 64.0,
+        "grade": "C"
+    },
+    {
+        "roll_no": "CSE098",
+        "name": "Aditi Khan",
+        "student_type": "UG",
+        "attendance": 71.0,
+        "subject_marks": {
+            "Python": 51.0,
+            "Mathematics": 100.0,
+            "Computer Fundamentals": 90.0,
+            "English": 52.0
+        },
+        "total": 293.0,
+        "average": 73.25,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE099",
+        "name": "Ananya Khan",
+        "student_type": "UG",
+        "attendance": 83.0,
+        "subject_marks": {
+            "Python": 99.0,
+            "Mathematics": 90.0,
+            "Computer Fundamentals": 47.0,
+            "English": 55.0
+        },
+        "total": 291.0,
+        "average": 72.75,
+        "grade": "B"
+    },
+    {
+        "roll_no": "CSE100",
+        "name": "Sana Rao",
+        "student_type": "PG",
+        "attendance": 95.0,
+        "subject_marks": {
+            "Python": 55.0,
+            "Mathematics": 57.0,
+            "Computer Fundamentals": 60.0,
+            "English": 39.0
+        },
+        "total": 211.0,
+        "average": 52.75,
+        "grade": "D"
+    },
+    {
+        "roll_no": "26",
+        "name": "KK",
+        "student_type": "UG",
+        "attendance": 86.0,
+        "subject_marks": {
+            "Python": 99.0,
+            "Mathematics": 99.0,
+            "Computer Fundamentals": 89.0,
+            "English": 100.0
+        },
+        "total": 387.0,
+        "average": 96.75,
+        "grade": "A"
+    }
+]
