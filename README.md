@@ -1,7 +1,10 @@
-## Installation and Setup
+## How to Use the Project
 
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the project folder in VS Code.
-4. Install the required libraries.
-5. Run the main.py file.
+1. Run the main.py file.
+2. Register or log in.
+3. Add income and expense records.
+4. Select expense categories.
+5. View monthly expense summaries.
+6. Check budget and spending analysis.
+7. View graphical reports.
+8. Exit the application.
