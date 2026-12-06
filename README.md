@@ -1,10 +1,7 @@
-## How to Use the Project
+## Troubleshooting
 
-1. Run the main.py file.
-2. Register or log in.
-3. Add income and expense records.
-4. Select expense categories.
-5. View monthly expense summaries.
-6. Check budget and spending analysis.
-7. View graphical reports.
-8. Exit the application.
+- Make sure Python is installed.
+- Install required libraries using requirements.txt.
+- Enter valid income and expense amounts.
+- Run the application from the project folder.
+- Check login credentials before signing in.
